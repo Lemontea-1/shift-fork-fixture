@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# SW temp
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.swp
+*.tmp
+
+# PDF (not needed for source)
+*.pdf
